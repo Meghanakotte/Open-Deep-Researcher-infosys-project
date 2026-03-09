@@ -22,6 +22,7 @@ Follow these steps to get the researcher running with the default configuration.
    - `TAVILY_API_KEY`
    - `GOOGLE_API_KEY` (Gemini)
    - `LANGSMITH_API_KEY`
+
 6. Start the LangGraph development server:
    ```bash
    uv run langgraph dev --allow-blocking
@@ -55,3 +56,10 @@ Follow these steps to get the researcher running with the default configuration.
    ```bash
    docker compose down
    ```
+   
+This project is based on the Open Deep Researcher project developed from the Infosys Springboard Virtual Internship program.
+
+Original repository: https://github.com/amalsalilan/Infosys-Springboard-Virtual-Internship-6.0-Open-Deep-Researcher-batch-2
+
+I have uploaded this repository for learning and demonstration purposes.
+
